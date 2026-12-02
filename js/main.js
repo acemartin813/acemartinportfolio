@@ -55,7 +55,7 @@ $('#nav').affix({
 	
 
     // Nivo Lightbox 
-    $('.portfolio-item a').nivoLightbox({
+    $('[data-lightbox-gallery]').nivoLightbox({
             effect: 'slideDown',  
             keyboardNav: true,                            
         });

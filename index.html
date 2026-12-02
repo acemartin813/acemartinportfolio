@@ -9,10 +9,6 @@
 
 <!-- Favicons
     ================================================== -->
-<link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="apple-touch-icon" sizes="72x72" href="img/apple-touch-icon-72x72.png">
-<link rel="apple-touch-icon" sizes="114x114" href="img/apple-touch-icon-114x114.png">
 
 <!-- Bootstrap -->
 <link rel="stylesheet" type="text/css"  href="css/bootstrap.css">
@@ -23,8 +19,8 @@
 <link rel="stylesheet" type="text/css"  href="css/style.css">
 <link rel="stylesheet" type="text/css" href="css/nivo-lightbox/nivo-lightbox.css">
 <link rel="stylesheet" type="text/css" href="css/nivo-lightbox/default.css">
-<link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700,800,600,300' rel='stylesheet' type='text/css'>
-<script type="text/javascript" src="js/modernizr.custom.js"></script>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400,700,800,600,300' rel='stylesheet' type='text/css'>
+
 
 <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
 <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
@@ -54,7 +50,7 @@
   <nav class="navbar navbar-custom">
     <div class="container">
       <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse"> <i class="fa fa-bars"></i> </button>
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-main-collapse" aria-label="Toggle navigation"> <i class="fa fa-bars"></i> </button>
       </div>
       
       <!-- Collect the nav links, forms, and other content for toggling -->
@@ -78,12 +74,12 @@
       <hr>
     </div>
     <div class="row">
-      <div class="col-md-12 text-center"><img src="img/meCropped.JPG" class="img-responsive"></div>
+      <div class="col-md-12 text-center"><img src="img/meCropped.JPG" class="img-responsive" alt="Ace Martin"></div>
       <div class="col-md-8 col-md-offset-2">
         <div class="about-text">
-          <p>I'm am a student at University of Wisconsin Stout pursuing a degree in computer science with a concentration of cyber security.
+          <p>I'm a student at the University of Wisconsin–Stout pursuing a degree in computer science with a concentration in cyber security.
           This page showcases some of the work I've done and how you can reach me.</p>
-            <p>Last updated Fall 2025</p>
+            <p>Last updated December 2026</p>
           </div>
       </div>
     </div>
@@ -111,36 +107,55 @@
     </div>
     <div class="row">
       <div class="portfolio-items">
-        <div class="col-sm-6 col-md-3 col-lg-3 cs text-center center">
+        <article class="col-sm-6 col-md-3 cs">
           <div class="portfolio-item">
-            <div class="hover-bg text-center center"> <a href="img/dragonProjectCodePreview.png" title="Dragon battle game where you can train, recruit, and fight dragons." data-type="image" data-lightbox-gallery="gallery1">
-              <div class="hover-text">
-                <h4>C++ Dragon Project</h4>
-              </div>
-              <img src="img/projectPreview.png" class="img-responsive" alt="C++ Dragon Project"> </a> </div>
+            <a class="project-preview" href="img/dragonProjectCodePreview.png" title="Dragon battle game where you can train, recruit, and fight dragons." data-lightbox-gallery="gallery1">
+              <img src="img/projectPreview.png" alt="Open the C++ Dragon Project code preview">
+            </a>
+            <div class="project-details">
+              <h3>C++ Dragon Project</h3>
+              <p>Programming</p>
+              <a href="https://github.com/sp24-cs244-richardt/AceDragonProject" target="_blank" rel="noopener noreferrer">View source</a>
+            </div>
           </div>
-            <div><a href="https://github.com/sp24-cs244-richardt/AceDragonProject" target="_blank" rel="noopener noreferrer">Dragon Project Link</a></div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 web text-center center">
+        </article>
+        <article class="col-sm-6 col-md-3 web">
           <div class="portfolio-item">
-            <div class="hover-bg text-center center"> <a href="https://acemartin813.github.io/SeoulKorea/" target="_blank" rel="noopener noreferrer" title="Website about Seoul written from scratch." 
-            data-preview="link">
-              <div class="hover-text">
-                <h4>Seoul Website</h4>
-              </div>
-              <img src="img/SeoulWebsite.png" class="img-responsive" alt="Seoul Website"> </a> </div>
+            <a class="project-preview" href="https://acemartin813.github.io/SeoulKorea/" target="_blank" rel="noopener noreferrer">
+              <img src="img/SeoulWebsite.png" alt="Open the Seoul Website">
+            </a>
+            <div class="project-details">
+              <h3>Seoul Website</h3>
+              <p>Web Design</p>
+              <a href="https://acemartin813.github.io/SeoulKorea/" target="_blank" rel="noopener noreferrer">Visit website</a>
+              <a href="https://github.com/acemartin813/SeoulKorea" target="_blank" rel="noopener noreferrer">View source</a>
+            </div>
           </div>
-            <div><a href="https://github.com/acemartin813/SeoulKorea" target="_blank" rel="noopener noreferrer">Seoul Website Link</a></div>
-        </div>
-        <div class="col-sm-6 col-md-3 col-lg-3 other text-center center">
+        </article>
+        <article class="col-sm-6 col-md-3 web">
           <div class="portfolio-item">
-            <div class="hover-bg text-center center"> <a href="img/AceMartinResume2026.pdf" target="_blank" rel="noopener noreferrer" data-preview="file">
-              <div class="hover-text">
-                <h4>Resume</h4>
-              </div>
-              <img src="img/resume.png" class="img-responsive" alt="Ace Martin Resume"> </a> </div>
+            <a class="project-preview" href="https://in-the-mood-for-film-1a67.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open In the Mood for Film">
+              <img src="img/in-the-mood-for-film.png" alt="In the Mood for Film homepage" width="1019" height="667">
+            </a>
+            <div class="project-details">
+              <h3>In the Mood for Film</h3>
+              <p>Capstone group project</p>
+              <a href="https://in-the-mood-for-film-1a67.onrender.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+            </div>
           </div>
-        </div>
+        </article>
+        <article class="col-sm-6 col-md-3 other">
+          <div class="portfolio-item">
+            <a class="project-preview" href="img/AceMartinResume2026.pdf" target="_blank" rel="noopener noreferrer">
+              <img src="img/resume.png" alt="Open Ace Martin’s resume">
+            </a>
+            <div class="project-details">
+              <h3>Resume</h3>
+              <p>2026</p>
+              <a href="img/AceMartinResume2026.pdf" target="_blank" rel="noopener noreferrer">View PDF</a>
+            </div>
+          </div>
+        </article>
           
       </div>
     </div>
@@ -155,11 +170,10 @@
     </div>
     <div class="col-md-8 col-md-offset-2">
       <p>Reach me at my email: <a href="mailto:ar17martin@gmail.com">ar17martin@gmail.com</a></p>
-        <p>--Check out my Github and Linkedin below--</p>
       <div class="social">
         <ul>
-          <li><a href="https://github.com/acemartin813" target="_blank" rel="noopener noreferrer"><i class="fa fa-github"></i></a></li>
-          <li><a href="https://www.linkedin.com/in/ace-martin-23463a325" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin"></i></a></li>
+          <li><a href="https://github.com/acemartin813" target="_blank" rel="noopener noreferrer"><i class="fa fa-github" aria-hidden="true"></i> GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ace-martin-23463a325" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
         </ul>
       </div>
     </div>
